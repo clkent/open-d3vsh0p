@@ -2,7 +2,7 @@
 
 **Open source AI code orchestration — turns product specs into tested, reviewed, and merged production code using Claude agents.**
 
-[![License: BSL 1.1](https://img.shields.io/badge/License-BSL%201.1-blue.svg)](LICENSE) [![Built with Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-orange.svg)](https://docs.anthropic.com/en/docs/agents-and-tools/claude-code/sdk) [![Node.js 20+](https://img.shields.io/badge/Node.js-20%2B-green.svg)](https://nodejs.org)
+[![License: BSL 1.1](https://img.shields.io/badge/License-BSL%201.1-blue.svg)](LICENSE) [![Built with Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-orange.svg)](https://docs.anthropic.com/en/docs/agents-and-tools/claude-code/sdk) [![Node.js 22+](https://img.shields.io/badge/Node.js-22%2B-green.svg)](https://nodejs.org)
 
 You define a product roadmap. d3vsh0p handles the rest — planning, implementation, testing, and merging. Morgan (the principal engineer) runs as a persistent Claude Code CLI session, reads the full roadmap, implements items sequentially with complete project context, and delegates to sub-agents when parallelism helps. It produces real commits, real PRs, and real production code.
 
@@ -18,7 +18,7 @@ cd open-d3vsh0p/platform/orchestrator && npm install
 ```
 
 ### Prerequisites
-- Node.js 20+
+- Node.js 22+
 - Claude Code CLI installed
 - GitHub CLI (`gh`) — authenticated via `gh auth login`
 
